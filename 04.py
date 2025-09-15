@@ -1,0 +1,6 @@
+print("Insira um número de segundos:")
+numero_segundos = (int(input()))
+minutos = (numero_segundos // 60)
+segundos_rs = (numero_segundos % 60)
+print(f"Convertendo {numero_segundos} segundo(os) em minutos, teremos {minutos} minuto(os)")
+print(f"E iram sobrar {segundos_rs} segundo(os).")

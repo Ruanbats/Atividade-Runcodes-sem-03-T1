@@ -1,0 +1,6 @@
+print("Insira o número de doces produzidos na fábrica:")
+doces = float(input())
+print("Insira agora o número de pacotes disponíveis:")
+pacotes = float(input())
+divisão = (doces // pacotes)
+print(f"Cada pacote irá possuir {int(divisão)} doces.")
